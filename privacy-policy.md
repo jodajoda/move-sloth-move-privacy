@@ -3,7 +3,7 @@ title: Privacy Policy
 permalink: /privacy-policy/
 ---
 
-**Last updated:** 18 November 2026
+**Last updated:** 7 December 2026
 
 [Magyar változat](https://jodajoda.github.io/move-sloth-move-privacy/privacy-policy/hu/)
 
@@ -15,9 +15,9 @@ Move Sloth Move is published by **Bereczki Attila**. For privacy questions, cont
 
 ### Information stored on your device
 
-The app does not require an account and contains no ads or third-party analytics SDKs. Game data — including your sloth's name, routine, completed activities, progress, and app settings — is stored locally on your device. The app also reads today's step count through Apple's Core Motion framework, if you grant motion access, and stores step progress locally. The app does not send this game or step data to the publisher.
+The app does not require an account and contains no ads or third-party analytics SDKs. Game data — including your sloth's name, routine, completed activities, progress, and app settings — is stored locally on your device. If you choose the mama sloth, this also includes the pregnancy week you enter, the optional baby name, prenatal vitamin and other pregnancy-related activity, and whether you accepted the [Terms of Use](https://jodajoda.github.io/move-sloth-move-privacy/terms-of-use/). This pregnancy information never leaves your device. The app also reads today's step count through Apple's Core Motion framework, if you grant motion access, and stores step progress locally. The app does not send this game or step data to the publisher.
 
-Reminders are scheduled locally on your device.
+Reminders are scheduled locally on your device. Reminders can appear on your lock screen; for the mama sloth you can turn on discreet reminders so they don't mention the baby.
 
 ### Optional weather feature
 

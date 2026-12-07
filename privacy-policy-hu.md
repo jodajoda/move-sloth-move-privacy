@@ -3,7 +3,7 @@ title: Adatvédelmi tájékoztató
 permalink: /privacy-policy/hu/
 ---
 
-**Utolsó frissítés:** 2026. november 18.
+**Utolsó frissítés:** 2026. december 7.
 
 [English version](https://jodajoda.github.io/move-sloth-move-privacy/privacy-policy/)
 
@@ -13,9 +13,9 @@ A Move Sloth Move kiadója: **Bereczki Attila**. Adatvédelmi kérdéssel ezen a
 
 ### A készüléken tárolt adatok
 
-Az alkalmazás használatához nem kell fiókot létrehozni. Nincsenek benne hirdetések vagy harmadik féltől származó analitikai SDK-k. A játék adatait — például a lajhár nevét, a napirendet, az elvégzett teendőket, az eredményeket és a beállításokat — az alkalmazás a készülékeden tárolja. Ha engedélyezed a mozgásadatok elérését, az app az Apple Core Motion keretrendszerén keresztül lekéri az aznapi lépésszámot, és helyben menti a lépéshaladást. Ezeket a játék- és lépésadatokat nem küldi el a kiadónak.
+Az alkalmazás használatához nem kell fiókot létrehozni. Nincsenek benne hirdetések vagy harmadik féltől származó analitikai SDK-k. A játék adatait — például a lajhár nevét, a napirendet, az elvégzett teendőket, az eredményeket és a beállításokat — az alkalmazás a készülékeden tárolja. Ha a kismama lajhárt választod, ide tartozik a megadott várandóssági hét, a baba (nem kötelező) neve, a várandósvitamin és más várandóssággal kapcsolatos teendők, valamint az, hogy elfogadtad-e a [Felhasználási feltételeket](https://jodajoda.github.io/move-sloth-move-privacy/terms-of-use/hu/). Ezek a várandóssággal kapcsolatos adatok soha nem hagyják el a készülékedet. Ha engedélyezed a mozgásadatok elérését, az app az Apple Core Motion keretrendszerén keresztül lekéri az aznapi lépésszámot, és helyben menti a lépéshaladást. Ezeket a játék- és lépésadatokat nem küldi el a kiadónak.
 
-Az emlékeztetőket az alkalmazás a készülékeden állítja be.
+Az emlékeztetőket az alkalmazás a készülékeden állítja be. Az emlékeztetők a zárolási képernyőn is megjelenhetnek; a kismama lajhárnál bekapcsolhatod a diszkrét emlékeztetőket, hogy ne utaljanak a babára.
 
 ### Opcionális időjárásfunkció
 
